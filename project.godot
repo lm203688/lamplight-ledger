@@ -1,0 +1,36 @@
+; Engine configuration file.
+; Hidden Ones: The Lamplight Ledger - Godot 4.8 merge mystery.
+
+config_version=5
+
+[application]
+
+config/name="Hidden Ones: The Lamplight Ledger"
+run/main_scene="res://scenes/Main.tscn"
+config/description="A calm, story-rich merge mystery. Restore a harbor ledger piece by piece, meet four lives tangled in one erased night, and decide what the truth is worth."
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/icon="res://assets/icon.png"
+boot_splash/bg_color=Color(0.031, 0.039, 0.047, 1)
+boot_splash/show_image=false
+
+[display]
+
+window/size/viewport_width=360
+window/size/viewport_height=640
+window/size/window_width_override=720
+window/size/window_height_override=1280
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=1
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.031, 0.039, 0.047, 1)
